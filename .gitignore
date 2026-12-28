@@ -22,3 +22,7 @@ env/
 # IDEs
 .vscode/
 .idea/
+
+# Assistant configuration (local only)
+.claude/
+CLAUDE.md
